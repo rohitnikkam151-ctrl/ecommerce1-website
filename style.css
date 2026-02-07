@@ -1,0 +1,117 @@
+body{
+    margin:0;
+    padding:0;
+}
+.nav{
+    background-color: rgb(192, 157, 197);
+    padding: 20px;
+    margin: 0%;
+    text-align: left;
+}
+.nav a{
+    padding: 5px 10px;
+    text-decoration:none ;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    font-weight: bold;
+
+}
+.logo{
+    margin-right: auto;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+.amazon{
+    height: 50px;
+    width: 150px;
+    margin-right: 220px;
+}
+
+.nav input{
+    padding:5px 10px;
+    height:30px;
+    width: 220px;
+
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+    font-family:'Courier New', Courier, monospace;
+    font-style: italic;
+    font-size: medium;
+
+    background-color: aquamarine;
+    outline: none;
+}
+
+
+
+
+
+
+.nav input:hover{
+    background-color: pink;
+    height:60px;
+    width:400px;
+    transition:1s;
+
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+
+
+.container{
+    display: grid;
+    grid-gap: 35px;
+    grid-template-columns: 400px 400px 400px 200px;
+    margin:2px;
+
+
+.image1{
+    margin: 25px;
+    border: 1px solid black;
+    width: 160px;
+    padding: 100px;
+    background-color: rgb(215, 210, 208);
+    border-radius: 20px;
+}
+
+
+.image1 button{
+    height: 40px;
+    width: 250px;
+    background-color: aquamarine;
+    border-radius:100px ;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.image2{
+    margin: 25px;
+    border: 2px solid black;
+    width: 300px;
+    padding: 20px;
+    background-color: lightblue;
+     border-radius: 20px;
+}
+
+.image2 button{
+    height: 40px;
+    width: 250px;
+    background-color: aquamarine;
+    border-radius:100px ;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: medium;
+}
+
+
+footer{
+    margin: auto
+    
+    color:rgb(26, 198, 221);
+    text-aline:center;
+    padding:15px;
+    margin-top :40px
+}
